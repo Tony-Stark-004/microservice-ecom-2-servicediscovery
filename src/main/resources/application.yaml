@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: servicediscovery
+
+server:
+  port: 8061
+
+eureka:
+  client:
+    register-with-eureka: false
+    fetch-registry: false
+    service-url:
+      defaultZone: http://localhost:8061/eureka/
